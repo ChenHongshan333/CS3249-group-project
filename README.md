@@ -1,8 +1,35 @@
-# CookTogether
+<div align="center">
+
+<img src="docs/assets/banner.svg" alt="CookTogether: a voice-first cooking assistant that sees through smart glasses" width="100%">
+
+<br>
+
+<a href="#-demo"><img src="https://img.shields.io/badge/Demo-Watch%20video-C44A3A?style=for-the-badge&logo=airplayvideo&logoColor=white" alt="Watch the demo"></a>
+<a href="https://canva.link/zb7ejhie2bxfyeu"><img src="https://img.shields.io/badge/Slides-Canva-4A7A36?style=for-the-badge" alt="Presentation slides"></a>
+<a href="docs/CS3249-Final-Report.pdf"><img src="https://img.shields.io/badge/Report-PDF-28332A?style=for-the-badge&logo=readthedocs&logoColor=white" alt="Final report (PDF)"></a>
+
+<br>
+
+![Flutter](https://img.shields.io/badge/Flutter-iOS%20%7C%20Android-02569B?style=flat-square&logo=flutter&logoColor=white)
+![FastAPI](https://img.shields.io/badge/FastAPI-Python%203.12-009688?style=flat-square&logo=fastapi&logoColor=white)
+![Claude](https://img.shields.io/badge/LLM-Claude%20%7C%20OpenAI%20%7C%20Qwen-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Whisper](https://img.shields.io/badge/On--device-Whisper%20%2B%20MiniLM-412991?style=flat-square)
+![Meta glasses](https://img.shields.io/badge/Ray--Ban%20Meta-glasses-0467DF?style=flat-square&logo=meta&logoColor=white)
+
+</div>
 
 **CookTogether** is a voice-first, vision-enabled hands-free cooking assistant for beginner cooks built for CS3249. Paired with **Ray-Ban Meta smart glasses** (with seamless iPhone camera and microphone fallback), it guides users through a recipe one step at a time—answering contextual cooking questions, adapting steps on the fly for missing ingredients or healthier swaps, managing timers, and visually checking cooking progress from the cook's point of view.
 
-> **Naming note:** The application is branded **CookTogether** (wake word: *"Hey Cooky"*). A few underlying technical identifiers retain the project's early working name, **CookAlong**—notably the hosted backend URL (`https://cookalong-backend.onrender.com`) and the iOS/Android Meta AI callback scheme (`cookalong://`).
+---
+
+## 🎬 Demo
+
+https://github.com/user-attachments/assets/39cfc5c1-4df9-499d-83f8-2c46f5f592e1
+
+## 📚 Slides & Report
+
+- **Presentation slides:** [view on Canva](https://canva.link/zb7ejhie2bxfyeu)
+- **Final report:** [`docs/CS3249-Final-Report.pdf`](docs/CS3249-Final-Report.pdf): user research, design goals, system design, user study results and ethical implications.
 
 ---
 
@@ -156,3 +183,18 @@ Run `grep -rn "INNOVATION:" mobile/ server/` from the repository root to jump di
 | **Intent Parser** | [`mobile/lib/services/voice_intent_parser.dart`](mobile/lib/services/voice_intent_parser.dart) | Hybrid NLU with question-vs-request guardrail & rule fallback |
 | **Safety & Adaptation** | [`server/app/safety.py`](server/app/safety.py) | Deterministic food-safety/allergy guardrail & phase-scoped action/step sanitizer |
 | **Safety & Adaptation** | [`mobile/lib/services/step_adapter.dart`](mobile/lib/services/step_adapter.dart) | Hybrid deterministic + LLM dynamic recipe step adaptation |
+
+---
+
+## 👥 Team
+
+CS3249 Conversational User Interfaces, AY2026/27 Semester 1, Group 3.
+
+| Member | Role | Main contributions |
+| --- | --- | --- |
+| **Jaxon Moh Xian Xuan** | App & Meta glasses | Flutter app; Meta glasses connection (camera, mic, speakers); designing and testing voice pipeline approaches |
+| **Chen Hongshan** | Backend, AI & app features | Web prototype; multi-model backend and deployment; prompts and safety rules; opening chat, missing-ingredient adaptation and healthier swaps; real-glasses connection, voice interrupts and timers; CI tests and PR reviews; slides, presentation and demo video |
+| **Xu Zhihan** | Backend & AI | Backend, prompts and step checks; healthier swap cards; phone camera fallback; timer offers; hands-on testing and issue tracking; user study questionnaire and results write-up; demo and tutorial videos |
+| **Peng Ziyi** | Conversation design & testing | Conversation rules and scripts; voice commands; prompt wording; related-work review; presentation demo |
+
+All members took part in the user interviews, the user study, the presentations and the final report.
