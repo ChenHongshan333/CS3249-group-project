@@ -24,7 +24,7 @@
 
 ## 🎬 Demo
 
-https://github.com/user-attachments/assets/39cfc5c1-4df9-499d-83f8-2c46f5f592e1
+https://github.com/user-attachments/assets/14ad8341-180f-4191-a447-b53333a332bc
 
 ## 📚 Slides & Report
 
